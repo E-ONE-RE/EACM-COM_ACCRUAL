@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Classification Key Table"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.ztcpr05"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_F590EE576972237CBE236EDCFD9FDD46E28714EC_TM",
+    "semanticObject": "ZEACM_ZTCPR05",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_F590EE576972237CBE236EDCFD9FDD46E28714EC_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Classification Key Table",
+        "subtitle": "ZTCPR05"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Table type commission"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.ztcpr06"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_DCA7237A0420199A1A82AA82BA9CF102AAE2F135_TM",
+    "semanticObject": "ZEACM_ZTCPR06",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_DCA7237A0420199A1A82AA82BA9CF102AAE2F135_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Table type commission",
+        "subtitle": "ZTCPR06"
+      }
+    }
+  ]
+}

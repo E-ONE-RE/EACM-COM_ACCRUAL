@@ -1,0 +1,49 @@
+managed implementation in class /EACM/BP_I_ZPR30 unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for /EACM/I_ZPR30 //alias <alias_name>
+persistent table /eacm/zpr30
+extensible
+draft table /eacm/zpr30_d
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master ( global )
+{
+  create ( authorization : global );
+  update;
+  delete;
+
+  field ( mandatory : create )
+   Prog;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   ChangedBy,
+   ChangedAt,
+   LocalLastChangedAt;
+
+  field ( readonly : update )
+   Prog;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for /eacm/zpr30 corresponding extensible
+    {
+      prog               = prog;
+      zmaxi              = zmaxi;
+      ztpes              = ztpes;
+      zinsft             = zinsft;
+      zggadd             = zggadd;
+      CreatedBy          = CREATED_BY;
+      CreatedAt          = CREATED_AT;
+      ChangedBy          = CHANGED_BY;
+      ChangedAt          = CHANGED_AT;
+      LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+    }
+}

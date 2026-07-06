@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Table for mode operation program"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.zpr30"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_A8DDC073EBB6244BC1FF2DCEE44691BD3766C878_TM",
+    "semanticObject": "zEACM_ZPR30",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_A8DDC073EBB6244BC1FF2DCEE44691BD3766C878_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Table for mode operation program",
+        "subtitle": "ZPR30"
+      }
+    }
+  ]
+}

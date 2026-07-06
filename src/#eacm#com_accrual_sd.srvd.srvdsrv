@@ -1,0 +1,10 @@
+@EndUserText.label: 'eACM - Accrual customizing'
+define service /EACM/COM_ACCRUAL_SD
+  provider contracts odata_v4_ui {
+  expose /EACM/C_ZTCPR06000;
+  expose /EACM/C_ZTCPR05000;
+  expose /EACM/C_ZTCPR04000;
+  expose /EACM/C_ZTCPR03000;
+  expose /EACM/C_ZTCPR02000;
+  expose /EACM/C_ZPR30;
+}

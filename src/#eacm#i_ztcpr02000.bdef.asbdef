@@ -1,0 +1,53 @@
+managed implementation in class /EACM/BP_I_ZTCPR02000 unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for /EACM/I_ZTCPR02000 alias /eacm/iZtcpr02000
+persistent table /EACM/ZTCPR02
+extensible
+draft table /EACM/ZTCPR000_D
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   Blart;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   ChangedBy,
+   ChangedAt,
+   LocalLastChangedAt;
+
+  field ( readonly : update )
+   Blart;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for /EACM/ZTCPR02 corresponding extensible
+  {
+    Blart = BLART;
+    Zinc = ZINC;
+    Zfatt = ZFATT;
+    Zeffe = ZEFFE;
+    Zinso = ZINSO;
+    Zgal = ZGAL;
+    Zpsc = ZPSC;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    ChangedBy = CHANGED_BY;
+    ChangedAt = CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+}

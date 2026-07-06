@@ -1,0 +1,6 @@
+@EndUserText.label: '/EACM/C_ZTCPR06000'
+@MappingRole: true
+define role /EACM/C_ZTCPR06000 {
+  grant select on /EACM/C_ZTCPR06000
+  where INHERITING CONDITIONS FROM ENTITY /EACM/I_ZTCPR06 REPLACING { ROOT WITH _BaseEntity };
+}

@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Table Special G/L Indicator"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.ztcpr03"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_AD0583B4D38132CF4684DE46E12296A93455B157_TM",
+    "semanticObject": "ZEACM_ZTCPR03",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_AD0583B4D38132CF4684DE46E12296A93455B157_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Table Special G/L Indicator",
+        "subtitle": "ZTCPR03"
+      }
+    }
+  ]
+}

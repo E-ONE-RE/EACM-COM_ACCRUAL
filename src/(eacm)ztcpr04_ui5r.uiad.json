@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Table type document / type processing"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.ztcpr04"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_3DA9DEC308960C485FD3A076755EB234BD222318_TM",
+    "semanticObject": "ZEACM_ZTCPR04",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_3DA9DEC308960C485FD3A076755EB234BD222318_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Table type document / type processing",
+        "subtitle": "ZTCPR04"
+      }
+    }
+  ]
+}

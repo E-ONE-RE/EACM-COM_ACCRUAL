@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Document type"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.ztcpr020"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_78C43E6755C093DE7EE9D63593D257AD4A33AB2F_TM",
+    "semanticObject": "ZEACM_ZTCPR020",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_78C43E6755C093DE7EE9D63593D257AD4A33AB2F_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Document type",
+        "subtitle": "ZTCPR020"
+      }
+    }
+  ]
+}
