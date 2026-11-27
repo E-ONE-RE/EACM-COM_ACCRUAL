@@ -1,7 +1,7 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "{{appDescription}}",
+    "description": "Document Type",
     "originalLanguage": "en",
     "abapLanguageVersion": "cloudDevelopment"
   },
@@ -27,8 +27,7 @@
       "tileType": "static",
       "isDefault": true,
       "standard": {
-        "title": "Document Type",
-        "subtitle": "ZTCPR02N"
+        "title": "Document Type"
       }
     }
   ]

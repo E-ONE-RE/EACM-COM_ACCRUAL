@@ -19,6 +19,19 @@
     <REFKIND>D</REFKIND>
     <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
    </DD04V>
+   <I18N_LANGS>
+    <LANGU>I</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Campo n. doc. FI - anno fiscale</DDTEXT>
+     <REPTEXT>Campo n.doc. FI - anno fiscale</REPTEXT>
+     <SCRTEXT_S>N.doc-a.f.</SCRTEXT_S>
+     <SCRTEXT_M>N.doc.-anno fisc.</SCRTEXT_M>
+     <SCRTEXT_L>Campo n.doc.-anno fisc.</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
   </asx:values>
  </asx:abap>
 </abapGit>

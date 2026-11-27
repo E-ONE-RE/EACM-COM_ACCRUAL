@@ -19,6 +19,19 @@
     <REFKIND>D</REFKIND>
     <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
    </DD04V>
+   <I18N_LANGS>
+    <LANGU>I</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Nessuna caparra su vendite</DDTEXT>
+     <REPTEXT>Nessuna caparra vendite</REPTEXT>
+     <SCRTEXT_S>No caparra</SCRTEXT_S>
+     <SCRTEXT_M>No cap. vendite</SCRTEXT_M>
+     <SCRTEXT_L>Nessuna caparra vendite</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
   </asx:values>
  </asx:abap>
 </abapGit>
