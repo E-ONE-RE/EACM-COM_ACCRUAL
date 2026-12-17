@@ -19,6 +19,19 @@
     <REFKIND>D</REFKIND>
     <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
    </DD04V>
+   <I18N_LANGS>
+    <LANGU>I</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Indicatore incasso</DDTEXT>
+     <REPTEXT>Incasso</REPTEXT>
+     <SCRTEXT_S>Incasso</SCRTEXT_S>
+     <SCRTEXT_M>Incasso</SCRTEXT_M>
+     <SCRTEXT_L>Incasso</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
   </asx:values>
  </asx:abap>
 </abapGit>

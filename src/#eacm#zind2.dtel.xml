@@ -19,6 +19,19 @@
     <REFKIND>D</REFKIND>
     <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
    </DD04V>
+   <I18N_LANGS>
+    <LANGU>I</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Documento precedente di 2° livello</DDTEXT>
+     <REPTEXT>Documento precedente di 2° livello</REPTEXT>
+     <SCRTEXT_S>Doc.2°liv.</SCRTEXT_S>
+     <SCRTEXT_M>Doc. prec. 2° liv.</SCRTEXT_M>
+     <SCRTEXT_L>Documento precedente di 2° livello</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
   </asx:values>
  </asx:abap>
 </abapGit>

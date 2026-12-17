@@ -19,6 +19,19 @@
     <REFKIND>D</REFKIND>
     <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
    </DD04V>
+   <I18N_LANGS>
+    <LANGU>I</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Indicatore giorni da aggiungere alla scadenza</DDTEXT>
+     <REPTEXT>Giorni da aggiungere alla scadenza</REPTEXT>
+     <SCRTEXT_S>GG agg.sc.</SCRTEXT_S>
+     <SCRTEXT_M>Giorni agg. scadenza</SCRTEXT_M>
+     <SCRTEXT_L>Giorni da aggiungere alla scadenza</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
   </asx:values>
  </asx:abap>
 </abapGit>

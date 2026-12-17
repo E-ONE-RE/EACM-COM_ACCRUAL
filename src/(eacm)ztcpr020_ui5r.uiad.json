@@ -1,7 +1,7 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "{{appDescription}}",
+    "description": "ZTCPR020",
     "originalLanguage": "en",
     "abapLanguageVersion": "cloudDevelopment"
   },
@@ -14,16 +14,16 @@
     "appId": "eacm.ztcpr020"
   },
   "navigation": {
-    "targetMappingId": "UI5R_78C43E6755C093DE7EE9D63593D257AD4A33AB2F_TM",
+    "targetMappingId": "/EACM/ZTCPR020_UI5R_TM",
     "semanticObject": "ZEACM_ZTCPR020",
-    "action": "manage",
+    "action": "display",
     "desktop": true,
     "tablet": true,
     "phone": true
   },
   "tiles": [
     {
-      "id": "UI5R_78C43E6755C093DE7EE9D63593D257AD4A33AB2F_AL",
+      "id": "/EACM/ZTCPR020_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {

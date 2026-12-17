@@ -19,6 +19,19 @@
     <REFKIND>D</REFKIND>
     <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
    </DD04V>
+   <I18N_LANGS>
+    <LANGU>I</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Numero di caratteri da copiare (campo 2)</DDTEXT>
+     <REPTEXT>Lunghezza (campo 2)</REPTEXT>
+     <SCRTEXT_S>Lungh. 2</SCRTEXT_S>
+     <SCRTEXT_M>Lunghezza (campo 2)</SCRTEXT_M>
+     <SCRTEXT_L>Lunghezza (campo 2)</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
   </asx:values>
  </asx:abap>
 </abapGit>
